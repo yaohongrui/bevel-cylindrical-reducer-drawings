@@ -1,0 +1,5 @@
+# 工作过程文件 / 归档 / 缓存（仅本地）
+work/
+subagent_logs/
+__pycache__/
+*.pyc
